@@ -1,1 +1,0 @@
-Welcome to the open-data-certificate wiki!
