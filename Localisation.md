@@ -8,7 +8,7 @@ To localise the Open Data Certificate, you need to adjust the questions in the L
 
 This guide outlines the questions that are asked in the Legal section and highlights areas that are likely to require changes for a particular jurisdiction.
 
-*Note: This summary does not include all the questions in the full questionnaire, nor does it include specific help and requirement text. These are given in the [full configuration files](https://github.com/theodi/open-data-certificate/tree/jurisdictions/prototype/jurisdictions) for each jurisdiction.*
+*Note: This summary does not include all the questions in the full questionnaire, nor does it include specific help and requirement text. These are given in the [full configuration files](https://github.com/theodi/open-data-certificate/tree/master/prototype/jurisdictions) for each jurisdiction.*
 
 ## Rights
 
