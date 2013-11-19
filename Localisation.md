@@ -26,11 +26,16 @@ In some countries, there may be laws that permit certain types of processing of 
 ### Default Questions
 
   * [publisherRights] **Do you have the rights to publish this data as open data?**
-      * [yes] *yes, you have the rights to publish this data as open data*
+      * [yes] *yes, you have the rights to publish this data as open data* *(standard)*
       * [no] *no, you don't have the rights to publish this data as open data*
       * [unsure] *you're not sure if you have the rights to publish this data as open data*
+      * [complicated] *the rights in this data are complicated or unclear*
 
 If you answer [no] you cannot get a certificate.
+
+If you answer [complicated] to [publisherRights] you are asked:
+
+  * [rightsRiskAssessment] **Where do you detail the risks people might encounter if they use this data?** *(pilot)*
 
 If you answer [yes] or [unsure] to [publisherRights] you are asked:
 
@@ -71,86 +76,83 @@ There are three kinds of localisation that may be applicable to this section:
 
 ### Default Questions
 
-  * [copyrightURL] **Where do you describe the copyright of this data?** *(pilot)*<br />
-    If a URL is provided for [copyrightURL] you are asked:
-    * [copyrightStatementMetadata] **Does your rights statement include machine-readable versions of**
-        * [license] licences *(standard)*
-        * [attribution] attribution *(expert)*
-        * [attributionURL] attribution URL *(expert)*
-        * [morePermissions] other permissions or alternative licences
-        * [useGuidelines] non-binding use guidelines
+  * [copyrightURL] **Where have you published the rights statement for this data?** *(pilot)*
 
-In Europe (and other countries that confer database rights on the creators of databases), the [contentLicence] question is split into two sets of questions about licences:
+In Europe (and other countries that confer database rights on the creators of databases), the following questions about data licensing ask about database rights as well as copyright in the data; in other places they only ask about copyright in the data.
 
-  * [dataLicence] **Under which licence can others reuse this data?**
-      * [odc-by] Open Data Commons Attribution License
-      * [odc-by-sa] Open Data Commons Open Database License (ODbL)
-      * [pddl] Open Data Commons Public Domain Dedication and Licence (PDDL)
-      * [cc0] Creative Commons CCZero
-      * [na] Not applicable
-      * [other] Other...
+  * [dataLicence] **Under which licence can people reuse this data?** *(raw)*
+      * [odc-by] *Open Data Commons Attribution License*
+      * [odc-odbl] *Open Data Commons Open Database License (ODbL)*
+      * [odc-pddl] *Open Data Commons Public Domain Dedication and Licence (PDDL)*
+      * [cc-zero] *Creative Commons CCZero*
+      * [na] *Not applicable*
+      * [other] *Other...*
       
     If [dataLicence] is [na] then you are asked:
     * [dataNotApplicable] **Why doesn't a licence apply to this data?**
-        * [norights] there are no database rights in it
-        * [expired] database rights have expired
-        * [waived] database rights have been waived<br />
-          * [dataWaiver] **Which waiver do you use to waive database rights?**
-            * [pddl] Open Data Commons Public Domain Dedication and Licence (PDDL)
-            * [cc0] Creative Commons CCZero
-            * [other] Other...
+        * [norights] *there are no copyright [or database rights] in this data*
+        * [expired] *copyright [and database rights] have expired*
+        * [waived] *copyright [and database rights] have been waived*<br />
+          * [dataWaiver] **Which waiver do you use to waive rights in the data?**
+            * [pddl] *Open Data Commons Public Domain Dedication and Licence (PDDL)*
+            * [cc0] *Creative Commons CCZero*
+            * [other] *Other...*
               * [dataOtherWaiver] **Where is the waiver for the database rights?** *(raw)*
     
     If [dataLicence] is [other] then you are asked:
     * [otherDataLicenceName] **What's the name of the licence?** *(raw)*
     * [otherDataLicenceURL] **Where is the licence?** *(raw)*
     * [otherDataLicenceOpen] **Is the licence an open licence?** *(raw)*
-
-  * [contentLicence] **Under which licence can others reuse this content?**
-      * [cc-by] Creative Commons Attribution
-      * [cc-by-sa] Creative Commons Attribution Share-Alike
-      * [cc0] Creative Commons CCZero
-      * [na] Not applicable
-      * [other] Other...
+  
+  * [contentRights] **Is there any copyright in the content of this data?**
+      * [norights] *no, the data only contains facts and numbers*
+      * [samerights] *yes, and the rights are all held by the same person or organisation*
+      * [mixedrights] *yes, and the rights are held by different people or organisations*
       
-    If [contentLicence] is [na] then you are asked:
-    * [contentNotApplicable] **Why doesn't a licence apply to this content?**
-        * [norights] there is no copyright in this data
-        * [expired] copyright has expired
-        * [waived] copyright has been waived<br />
-          * [contentWaiver] **Which waiver do you use to waive copyright?**
-            * [cc0] Creative Commons CCZero
-            * [other] Other...
-              * [contentOtherWaiver] **Where is the waiver for the copyright?** *(raw)*
+    If [contentRights] is [norights] then you are asked:
+      * **Is the content of the data marked as public domain?** *(standard)*
     
-    If [contentLicence] is [other] then you are asked:
-    * [otherContentLicenceName] **What's the name of the licence?** *(raw)*
-    * [otherContentLicenceURL] **Where is the licence?** *(raw)*
-    * [otherContentLicenceOpen] **Is the licence an open licence?** *(raw)*
+    If [contentRights] is [samerights] then you are asked:
+      * [contentLicence] **Under which licence can others reuse content?**
+          * [cc-by] *Creative Commons Attribution*
+          * [cc-by-sa] *Creative Commons Attribution Share-Alike*
+          * [cc-zero] *Creative Commons CCZero*
+          * [na] *Not applicable*
+          * [other] *Other...*
+          
+       If [contentLicence] is [na] then you are asked:
+       * [contentNotApplicable] **Why doesn't a licence apply to this content?**
+           * [norights] *there is no copyright in this data*
+           * [expired] *copyright has expired*
+           * [waived] *copyright has been waived*
+              * [contentWaiver] **Which waiver do you use to waive copyright?**
+                * [cc0] *Creative Commons CCZero*
+                * [other] *Other...*
+                  * [contentOtherWaiver] **Where is the waiver for the copyright?** *(raw)*
+        
+       If [contentLicence] is [other] then you are asked:
+       * [otherContentLicenceName] **What's the name of the licence?** *(raw)*
+       * [otherContentLicenceURL] **Where is the licence?** *(raw)*
+       * [otherContentLicenceOpen] **Is the licence an open licence?** *(raw)*
+  
+    If [contentRights] is [mixedrights] then you are asked:
+      * **Where are the rights and licensing of the content explained?** *(raw)*
+  
+Finally, if a URL is provided for [copyrightURL] you are asked:
 
-In the rest of the world, these are combined into one set of questions about the copyright of the data:
-
-  * [contentLicence] **Under which licence can others reuse this data?**
-      * [cc-by] Creative Commons Attribution
-      * [cc-by-sa] Creative Commons Attribution Share-Alike
-      * [cc0] Creative Commons CCZero
-      * [na] Not applicable
-      * [other] Other...
-      
-    If [contentLicence] is [na] then you are asked:
-    * [contentNotApplicable] **Why doesn't a licence apply to this data?**
-        * [norights] there is no copyright in this data
-        * [expired] copyright has expired
-        * [waived] copyright has been waived<br />
-          * [contentWaiver] **Which waiver do you use to waive copyright?**
-            * [cc0] Creative Commons CCZero
-            * [other] Other...
-              * [contentOtherWaiver] **Where is the waiver for the copyright?** *(raw)*
+  * [copyrightStatementMetadata] **Does your rights statement include machine-readable versions of**
+      * [dataLicense] *data licence* *(standard)*
+      * [contentLicense] *content licence* *(standard)*
+      * [attribution] *attribution text* *(standard)*
+      * [attributionURL] *attribution URL* *(standard)*
+      * [copyrightNotice] *copyright notice or statement* *(expert)*
+      * [copyrightYear] *copyright year* *(expert)*
+      * [copyrightHolder] *copyright holder* *(expert)*
     
-    If [contentLicence] is [other] then you are asked:
-    * [otherContentLicenceName] **What's the name of the licence?** *(raw)*
-    * [otherContentLicenceURL] **Where is the licence?** *(raw)*
-    * [otherContentLicenceOpen] **Is the licence an open licence?** *(raw)*
+    In Europe and other countries with a database right, there are also the options:
+    
+      * [databaseRightYear] *database right year* *(expert)*
+      * [databaseRightHolder] *database right holder* *(expert)*
 
 ## Privacy
 
@@ -167,9 +169,9 @@ Different countries have very different laws around privacy. The questions here 
 ### Defaut Questions
 
   * [dataPersonal] **Can individuals be identified from this data?**
-    * [not-personal] no, the data is not about people or their activities
-    * [summarised] no, the data has been aggregated so individuals can't be identified
-    * [individual] yes, there is a risk that individuals be identified, for example by third parties with access to extra information
+    * [not-personal] *no, the data is not about people or their activities*
+    * [summarised] *no, the data has been anonymised by aggregating individuals into groups, so they can't be distinguished from other people in the group*
+    * [individual] *yes, there is a risk that individuals be identified, for example by third parties with access to extra information*
 
 If [dataPersonal] is [summarised] then you are asked:
 
