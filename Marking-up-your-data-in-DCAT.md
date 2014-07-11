@@ -2,6 +2,8 @@ The [Data Catalog Vocabulary (DCAT)](http://www.w3.org/TR/vocab-dcat/) is a simp
 
 This guide will give you some simple pointers towards marking up your data in DCAT using RDFa. For more advanced use cases, take a look at the [official W3C documentation](http://www.w3.org/TR/vocab-dcat/).
 
+If you mark up your dataset in DCAT format, http://certificates.theodi.org will be able to automatically populate some of the answers for you, making the whole process a little bit simpler!
+
 ## Getting started
 
 The first thing to do is to let machines know you're talking about a dataset. Start by marking up your HTML page like so (replace {url} with the URL of your dataset page)
