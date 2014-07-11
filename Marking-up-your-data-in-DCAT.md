@@ -36,7 +36,7 @@ You can then add the various pieces of metadata as follows. Again, the HTML elem
 <p property="dct:created" content='2010-10-25T09:00:00+00:00' datatype='xsd:dateTime'>25th October 2010</p>
 ```
 
-The human readable date can be anything, but the machine readable date (in `content`), must be a date in the [XML schema dateTime format](http://www.w3.org/TR/xmlschema-2/#dateTime).
+The human readable date can be anything, but the machine readable date (in `content`), must be correspond to the format specified in `datatype` (in this case [XML schema dateTime format](http://www.w3.org/TR/xmlschema-2/#dateTime)).
 
 ### Date modified
 
