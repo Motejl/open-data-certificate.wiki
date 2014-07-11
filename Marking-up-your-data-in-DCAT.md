@@ -107,13 +107,15 @@ A dataset can have a number of distributions, for example, if you publish a seri
     <ul>
         <li><strong>Format</strong> <span content='{format}' property='dcat:mediaType'>{format (human readable)</span></li>
         <li><strong>Size</strong> <span content='{size in bytes}' datatype='xsd:decimal' property='dcat:byteSize'>{size (human readable)}</span></li>
-        <li><strong>Issued</strong> <span property='dct:issued'>{date issued}</span></li>
+        <li><strong>Issued</strong> <span property='dct:issued' content='{date issued}' datatype='xsd:date'>{date issued (human readable)}</span></li>
     </ul>        
     <p><a href='{link to data}' property='dcat:accessURL'>Download the full dataset</a></p>
 </div>  
 ```
 
 `{format}` must be a [recognised MIME type](http://www.iana.org/assignments/media-types/media-types.xhtml), (for example `text/csv` or `application/json`)
+
+In this context, `date issued` must also be in [XML schema date format](http://www.w3.org/TR/xmlschema-2/#date)
 
 ## Putting it all together
 
@@ -172,3 +174,5 @@ Here's an example of a complete DCAT marked up page:
     </body>
 </html>
 ```
+
+You can also see an example 'in the wild' at http://smtm.labs.theodi.org/download/
