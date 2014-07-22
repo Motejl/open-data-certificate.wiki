@@ -1,12 +1,16 @@
-The [Data Catalog Vocabulary (DCAT)](http://www.w3.org/TR/vocab-dcat/) is a simple way of providing a machine readable way of describing a dataset.
+The [Data Catalog Vocabulary (DCAT)](http://www.w3.org/TR/vocab-dcat/) defines a standard way to publish machine-readable metadata about a dataset.
 
-This guide will give you some simple pointers towards marking up your data in DCAT using RDFa. For more advanced use cases, take a look at the [official W3C documentation](http://www.w3.org/TR/vocab-dcat/).
+The simplest way to publish a description of your dataset is to publish DCAT metadata using RDFa. RDFa allows machine-readable metadata to be embedded in a webpage. This means that publishing your dataset metadata can be easily achieved by updating the HTML for your dataset homepage.
 
-If you mark up your dataset in DCAT format, http://certificates.theodi.org will be able to automatically populate some of the answers for you, making the whole process a little bit simpler!
+This guide provides a short introduction to publishing DCAT metadata using RDFa. For more advanced use cases, including publishing data in other formats, take a look at the [official W3C documentation for DCAT](http://www.w3.org/TR/vocab-dcat/). The [RDFa primer](http://www.w3.org/TR/xhtml-rdfa-primer/) may also be useful background reading.
+
+The [Open Data Certificates](http://certificates.theodi.org) application supports reading DCAT published as RDFa. So as well as providing machine-readable metadata for data consumers, using DCAT will simplify the process of certifying your dataset as the application will be able to automatically populate some of the answers for you.
 
 ## Getting started
 
-The first thing to do is to let machines know you're talking about a dataset. Start by marking up your HTML page like so (replace {url} with the URL of your dataset page)
+The first thing to do is to let applications know that your web page is describing a dataset. To do this we need to declare the metadata schemas we will be using to describe the dataset and then indicate the type of thing being described.
+
+Here is a fragment of HTML that provides a starting point. Replace `{url}` with the URL of your dataset page.
 
 ```HTML
 <html prefix="dct: http://purl.org/dc/terms/
@@ -15,14 +19,21 @@ The first thing to do is to let machines know you're talking about a dataset. St
               foaf: http://xmlns.com/foaf/0.1/">
     <body>    
         <div typeof="dcat:Dataset" resource="{url}">
+        ...
         </div>
     </body>
 </html>
 ```
 
-All of the metadata can then go inside the `<div>`, this can be any HTML element, it doesn't necessarily have to be a div, just adapt this to your dataset's page.
+The `html` element has a `prefix` attribute that declares the schemes. The `div` element declares which resource it is describing and the type of resource using the `resource` and `typeof` attributes.
 
-You can then add the various pieces of metadata as follows. Again, the HTML element names are just a suggestion, they can be anything you want.
+The rest of the metadata about the dataset will then be added to HTML elements nested inside this container `<div>`. You don't have to use a `div` element, it could be any HTML element, so adapt this to the structure of your dataset's page.
+
+The following sections each illustrate how to add extra metadata elements that flesh out the description of your dataset. Try and provide as full a description of your dataset as possible.
+
+Again, the HTML elements used in the examples are just a suggestion, they can be anything you want, so adapt the examples to your existing page. You may need to add some extra elements, e.g. to wrap dates, titles, etc .that are already in the page as plain-text.
+
+The important part of the examples are the RDFa attributes: `about`, `property`, `content`, `datatype`, etc. These attributes define what property of the dataset is being described and provide the machine-readable metadata.
 
 ### Title
 
