@@ -53,10 +53,10 @@ The vision is for us to have a site to which people can go to:
 
 To give rewards and a feeling of progress, certificates will be awarded at different levels:
 
-  * a **basic** certificate is for data that meets the fundamental requirements for open data
+  * a **raw** certificate is for data that meets the fundamental requirements for open data
   * a **pilot** certificate is for initial forays into publishing open data, which provides enough to prompt experimentation with a dataset
   * a **standard** certificate is for routinely published open data that encourages reuse
-  * an **exemplar** certificate is for open data that provides reliable key information infrastructure
+  * an **expert** certificate is for open data that provides reliable key information infrastructure
 
 These levels are used to make it clear that publishing open data is a journey, and that some datasets are more useful &mdash; to reusers, to the publisher, and to society in general &mdash; than others.
 
