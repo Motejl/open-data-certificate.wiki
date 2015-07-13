@@ -6,12 +6,6 @@ Celý „certifikát“ v obecném smyslu jsou tři věci: (1) webová aplikace,
 
 Původní proces lokalizace víceméně počítal s ruční úpravou zdrojových XML souborů formuláře. Jelikož to nebylo ideální pro technicky méně zdatné překladatele, vznikl v anglickém týmu mix různých spreadsheetů a skriptů, které měly lokalizaci usnadnit. V posledních několika měsících se lokalizace pomalu přesouvá do externího nástroje [Transifex](http://www.transifex.com), kde by měla být výrazně pohodlnější. Než se ale nový proces usadí, dá se říct, že žádný pevný proces neexistuje a nejjistější autoritativní zdroj informací nabízí zdrojové soubory přímo v repository.
 
-## Kde co najít
-
-* Výsledná aplikace běží na webu [certificates.theodi.org](https://certificates.theodi.org).
-* Zdroje aplikace i formuláře jsou na [GitHubu ODI](https://github.com/theodi/open-data-certificate).
-* Právní část formuláře je v souboru [`certificate.CZ.xml`](prototype/jurisdictions/certificate.CZ.xml), zbytek v souboru [`certificate.cz.xml`](prototype/translations/certificate.cz.xml).
-
 ## Poznámky k české lokalizaci
 
 ### Licencování
