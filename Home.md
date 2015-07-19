@@ -11,3 +11,8 @@ Původní proces lokalizace víceméně počítal s ruční úpravou zdrojových
 ### Licencování
 
 Pro české právní prostředí bylo potřeba přepsat otázky ohledně autorských a databázových práv, viz diskuzi a diagram v [#4](https://github.com/zoul/open-data-certificate/issues/4). Licence obecně vyžadují při lokalizaci větší péči, protože se nejde jednoduše odvolat na jejich anglické verze – viz [projekt české lokalizace Creative Commons](http://www.creativecommons.cz).
+
+### Slovníček
+
+* _Dataset_ jsme se nakonec po delší diskuzi rozhodli překládat jako „datová sada“, hlavně pro kompatibilitu s existujícími překlady.
+* Nevím, jestli existuje zavedený anglický překlad českého [úředního díla](https://cs.wikipedia.org/wiki/Úředn%C3%AD_d%C3%ADlo). Zvolil jsem „government work“.
