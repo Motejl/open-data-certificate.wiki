@@ -1,4 +1,4 @@
-# Certifikát otevřených dat: Poznámky k české lokalizaci
+# Certifikát otevřených dat: Poznámky k české lokalizaci
 
 Certifikát otevřených dat je webová aplikace od britské společnosti [Open Data Institute](http://theodi.org), jeho českou lokalizaci inicioval [Fond Otakara Motejla](http://motejl.cz).
 
