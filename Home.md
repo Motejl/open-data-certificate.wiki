@@ -1,18 +1,21 @@
-# Certifikát otevřených dat: poznámky k české lokalizaci
+# Certifikát otevřených dat: Poznámky k české lokalizaci
+
+Certifikát otevřených dat je webová aplikace od britské společnosti [Open Data Institute](http://theodi.org), jeho českou lokalizaci inicioval [Fond Otakara Motejla](http://motejl.cz).
 
 Celý „certifikát“ v obecném smyslu jsou tři věci: (1) webová aplikace, (2) formulář, který se v téhle aplikaci zobrazí, a (3) vygenerovaný certifikát. Tohle rozdělení lokalizaci trochu komplikuje, protože texty nejsou vždy pohromadě a bývá těžké zjistit, kde a v jakém kontextu se který řetězec zobrazí. Například ve zdrojových souborech formuláře (tedy té druhé z výše vyjmenovaných částí) jsou řetězce jak pro interaktivní formulář, který uživatelé vyplňují, tak řetězce pro výsledný vygenerovaný certifikát. Tyto řetězce jsou občas úplně stejné, občas se liší třeba jen velikostí písmen, občas se drobně liší formulací. Je potřeba si uvědomovat, do které části aplikace který řetězec patří.
 
-## Proces lokalizace
+## Zapojte se!
 
-Původní proces lokalizace víceméně počítal s ruční úpravou zdrojových XML souborů formuláře. Jelikož to nebylo ideální pro technicky méně zdatné překladatele, vznikl v anglickém týmu mix různých spreadsheetů a skriptů, které měly lokalizaci usnadnit. V posledních několika měsících se lokalizace pomalu přesouvá do externího nástroje [Transifex](http://www.transifex.com), kde by měla být výrazně pohodlnější. Než se ale nový proces usadí, dá se říct, že žádný pevný proces neexistuje a nejjistější autoritativní zdroj informací nabízí zdrojové soubory přímo v repository.
+* [Zkuste si certifikovat nějakou českou datovou sadu](https://certificates.theodi.org/cs) a napište nám, pokud je něco špatně přeložené, nesrozumitelné, nefunguje a podobně.
+* Projděte si [certifikáty českých datových sad](https://certificates.theodi.org/cs/datasets?utf8=✓&search=&datahub=&level=&jurisdiction=cz) a napište nám, pokud je něco špatně přeložené, nesrozumitelné, nefunguje a podobně.
 
-## Poznámky k české lokalizaci
+## Odkazy
 
-### Licencování
+* [Chyby, které jsme hlásili ODI](https://github.com/theodi/open-data-certificate/issues/created_by/zoul)
+* [Opravené chyby, které čekají na merge](https://github.com/Motejl/open-data-certificate/labels/zbývá%20merge)
+* [Aktuální seznam commitů v české lokalizační větvi](https://github.com/theodi/open-data-certificate/compare/staging...Motejl:czech-localization-updates)
+* [Všechny datové sady v jurisdikci CZ](https://certificates.theodi.org/cs/datasets?utf8=✓&search=&datahub=&level=&jurisdiction=cz)
 
-Pro české právní prostředí bylo potřeba přepsat otázky ohledně autorských a databázových práv, viz diskuzi a diagram v [#4](https://github.com/zoul/open-data-certificate/issues/4). Licence obecně vyžadují při lokalizaci větší péči, protože se nejde jednoduše odvolat na jejich anglické verze – viz [projekt české lokalizace Creative Commons](http://www.creativecommons.cz).
+## Kontakt
 
-### Slovníček
-
-* _Dataset_ jsme se nakonec po delší diskuzi rozhodli překládat jako „datová sada“, hlavně pro kompatibilitu s existujícími překlady.
-* Nevím, jestli existuje zavedený anglický překlad českého [úředního díla](https://cs.wikipedia.org/wiki/Úředn%C3%AD_d%C3%ADlo). Zvolil jsem „government work“.
+Ve Fondu Otakara Motejla má Certifikát na starosti Michal Kubáň, <michal.kuban@motejl.cz>. Většinu českého překladu má na svědomí [Tomáš Znamenáček](https://github.com/zoul). Pište mailem, [založte novou jízdenku na GitHubu](https://github.com/Motejl/open-data-certificate/issues).
