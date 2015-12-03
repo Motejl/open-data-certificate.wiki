@@ -9,6 +9,17 @@ Celý „certifikát“ v obecném smyslu jsou tři věci: (1) webová aplikace,
 * [Zkuste si certifikovat nějakou českou datovou sadu](https://certificates.theodi.org/cs) a napište nám, pokud je něco špatně přeložené, nesrozumitelné, nefunguje a podobně.
 * Projděte si [certifikáty českých datových sad](https://certificates.theodi.org/cs/datasets?utf8=✓&search=&datahub=&level=&jurisdiction=cz) a napište nám, pokud je něco špatně přeložené, nesrozumitelné, nefunguje a podobně.
 
+## Životní cyklus změn
+
+Změny provedené českým lokalizačním týmem probublávají do oficiální aplikace zhruba následující cestou:
+
+1. Na začátku je commit do tohoto repository.
+2. Pošleme pull request do anglického repository, [theodi/open-data-certificate](https://github.com/theodi/open-data-certificate).
+3. Po úspěšném vyřízení pull requestu se změny výhledově objeví [na testovacím serveru](http://staging.certificates.theodi.org/cs/).
+4. Pokud se nic nerozsype, dorazí změna až na [produkční server](https://certificates.theodi.org/cs/).
+
+Pokud vás zajímá, která verze kódu zrovna visí na kterém serveru, podívejte se na [stránku Releases](https://github.com/theodi/open-data-certificate/releases) v anglickém repository. Tagem `CURRENT` je označený produkční server, tagem `STAGING` je označený testovací server. *Produkční a testovací servery mají úplně oddělené databáze, takže například uživatelský účet nebo certifikát založený na testovacím serveru není vidět na produkčním serveru (a naopak, pochopitelně).*
+
 ## Odkazy
 
 * [Chyby, které jsme hlásili ODI](https://github.com/theodi/open-data-certificate/issues/created_by/zoul)
