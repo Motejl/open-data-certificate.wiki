@@ -30,3 +30,5 @@ Pokud vás zajímá, která verze kódu zrovna visí na kterém serveru, podíve
 ## Kontakt
 
 Ve Fondu Otakara Motejla má Certifikát na starosti Michal Kubáň, <michal.kuban@motejl.cz>. Většinu českého překladu má na svědomí [Tomáš Znamenáček](https://github.com/zoul). Pište mailem, [založte novou jízdenku na GitHubu](https://github.com/Motejl/open-data-certificate/issues).
+
+[![Join the chat at https://gitter.im/Motejl/open-data-certificate](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Motejl/open-data-certificate?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
